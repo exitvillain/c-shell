@@ -1,3 +1,7 @@
+## Link to Youtube Walkthrough 
+## Programming for Hackers #1: How a Linux Shell Actually Runs Commands (fork & execvp in C)
+# https://www.youtube.com/watch?v=04XoZA1hxS0
+
 ## Example (what shell_v3.c can do)
 ```bash
 $ ls -la
