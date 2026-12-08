@@ -6,7 +6,7 @@ A custom Unix shell written from scratch in pure C using POSIX system calls (`fo
 
 ## 🎥 Video Walkthrough — Part 1
 
-[![Programming for Hackers #1: How a Linux Shell Actually Runs Commands (fork & execvp in C)](thumbnail3.jpg)](https://www.youtube.com/watch?v=04XoZA1hxS0)
+[![Programming for Hackers #1: How a Linux Shell Actually Runs Commands (fork & execvp in C)](thumbnail3.jpeg)](https://www.youtube.com/watch?v=04XoZA1hxS0)
 
 > **Watch on YouTube:** [Programming for Hackers #1: How a Linux Shell Actually Runs Commands (`fork` & `execvp` in C)](https://www.youtube.com/watch?v=04XoZA1hxS0)
 
