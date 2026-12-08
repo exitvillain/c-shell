@@ -1,10 +1,41 @@
-## Link to Youtube Walkthrough 
-## Programming for Hackers #1: How a Linux Shell Actually Runs Commands (fork & execvp in C)
-# https://www.youtube.com/watch?v=04XoZA1hxS0
+# Programming for Hackers: Building a Unix Shell in C
+
+A custom Unix shell written from scratch in pure C using POSIX system calls (`fork`, `execvp`, `wait`, `open`, `dup2`, and `pipe`)—with zero third-party libraries and a custom character-by-character input tokenizer (no `strtok`).
+
+---
+
+## 🎥 Video Walkthrough — Part 1
+
+[![Programming for Hackers #1: How a Linux Shell Actually Runs Commands (fork & execvp in C)](thumbnail3.jpg)](https://www.youtube.com/watch?v=04XoZA1hxS0)
+
+> **Watch on YouTube:** [Programming for Hackers #1: How a Linux Shell Actually Runs Commands (`fork` & `execvp` in C)](https://www.youtube.com/watch?v=04XoZA1hxS0)
+
+---
+
+## 📚 Series Roadmap & Source Files
+
+| Episode | Topic | Core System Calls / Concepts | Status |
+| :--- | :--- | :--- | :--- |
+| **Part 1** | Command Execution | `fork()`, `execvp()`, `wait(NULL)`, `char *argv[]` | ✅ [Watch Video](https://www.youtube.com/watch?v=04XoZA1hxS0) |
+| **Part 2** | Custom String Tokenizer | `fgets()`, in-place `\0` null-termination, pointer arrays | 🔜 Coming Soon |
+| **Part 3** | File I/O Redirection (`<`, `>`) | `open()`, `dup2()`, standard file descriptors (`0`, `1`) | 🔜 Coming Soon |
+| **Part 4** | Unix Pipes (`\|`) | `pipe()`, multi-child `fork()`, closing unused FDs | 🔜 Coming Soon |
+
+---
+
+## ⚡ Quick Start
+
+Compile with `clang` or `gcc` and run:
+
+```bash
+clang shell_v1.c -o shell
+./shell
+```
 
 ## Example (what shell_v3.c can do)
 ```bash
 $ ls -la
+$ grep main < shell_v3.c
 $ ls -l /tmp
 $ cat shell.c
 $ ls | grep hello.c
@@ -12,6 +43,7 @@ $ ls > somefile.txt
 $ sort < somefile.txt
 $ ls      >   somefile.txt
 $      ls   >  somefile.txt
+$ ls -la | grep .c
 $ whoami
 $ ls       -la
 $     ls
