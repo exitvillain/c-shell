@@ -3,23 +3,33 @@
 A custom Unix shell written from scratch in pure C using POSIX system calls (`fork`, `execvp`, `wait`, `open`, `dup2`, and `pipe`)—with zero third-party libraries and a custom character-by-character input tokenizer (no `strtok`).
 
 ---
+## 🎥 Video Walkthrough — Part 1 (shell_v1.c)
+[![How a Linux Shell Actually Runs Commands (fork & execvp) | Building a Simple Shell in C Part 1](thumbnail3.jpeg)](https://youtube.com)
 
-## 🎥 Video Walkthrough — Part 1
-
-[![Programming for Hackers #1: How a Linux Shell Actually Runs Commands (fork & execvp in C)](thumbnail3.jpeg)](https://www.youtube.com/watch?v=04XoZA1hxS0)
-
-> **Watch on YouTube:** [Programming for Hackers #1: How a Linux Shell Actually Runs Commands (`fork` & `execvp` in C)](https://www.youtube.com/watch?v=04XoZA1hxS0)
+> **Watch on YouTube:** [How a Linux Shell Actually Runs Commands (`fork` & `execvp`) | Building a Simple Shell in C Part 1](https://youtube.com)
 
 ---
 
-## 📚 Series Roadmap & Source Files
+## 🎥 Video Walkthrough — Part 2 (shell_v2.c) — Tokenizer
+[![How a Linux Shell Tokenizes Commands in C | Building a Simple Shell in C Part 2](https://youtube.com)](https://youtu.be)
 
-| Episode | Topic | Core System Calls / Concepts | Status |
-| :--- | :--- | :--- | :--- |
-| **Part 1** | Command Execution | `fork()`, `execvp()`, `wait(NULL)`, `char *argv[]` | ✅ [Watch Video](https://www.youtube.com/watch?v=04XoZA1hxS0) |
-| **Part 2** | Custom String Tokenizer | `fgets()`, in-place `\0` null-termination, pointer arrays | 🔜 Coming Soon |
-| **Part 3** | File I/O Redirection (`<`, `>`) | `open()`, `dup2()`, standard file descriptors (`0`, `1`) | 🔜 Coming Soon |
-| **Part 4** | Unix Pipes (`\|`) | `pipe()`, multi-child `fork()`, closing unused FDs | 🔜 Coming Soon |
+> **Watch on YouTube:** [How a Linux Shell Tokenizes Commands in C | Building a Simple Shell in C Part 2](https://youtu.be)
+
+---
+
+## 🎥 Video Walkthrough — Part 3 (shell_v3.c) — Pipes
+[![How Linux Pipes Actually Work | Building a Simple Shell in C Part 3](https://youtube.com)](https://youtu.be)
+
+> **Watch on YouTube:** [How Linux Pipes Actually Work | Building a Simple Shell in C Part 3](https://youtu.be)
+
+---
+
+## 🎥 Video Walkthrough — Part 4 (shell_v4.c) — Input/Output Redirection
+[![How Linux I/O Redirection Actually Works | Building a Simple Shell in C Part 4](https://youtube.com)](https://youtu.be)
+
+> **Watch on YouTube:** [How Linux I/O Redirection Actually Works | Building a Simple Shell in C Part 4](https://youtu.be)
+
+
 
 ---
 
