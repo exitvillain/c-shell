@@ -11,24 +11,23 @@ A custom Unix shell written from scratch in pure C using POSIX system calls (`fo
 ---
 
 ## 🎥 Video Walkthrough — Part 2 (shell_v2.c) — Tokenizer
-[![How a Linux Shell Tokenizes Commands in C | Building a Simple Shell in C Part 2](https://youtube.com)](https://youtu.be)
+[![Building a Tokenizer From Scratch (No strtok, No malloc) | Building a Simple Shell in C Part 2](https://youtube.com)](https://youtu.be/9jpGfxd0R_o)
 
-> **Watch on YouTube:** [How a Linux Shell Tokenizes Commands in C | Building a Simple Shell in C Part 2](https://youtu.be)
+> **Watch on YouTube:** [Building a Tokenizer From Scratch (No `strtok`, No `malloc`) | Building a Simple Shell in C Part 2](https://youtu.be/9jpGfxd0R_o)
 
 ---
 
 ## 🎥 Video Walkthrough — Part 3 (shell_v3.c) — Pipes
-[![How Linux Pipes Actually Work | Building a Simple Shell in C Part 3](https://youtube.com)](https://youtu.be)
+[![Unix Pipes: Finally Understand the File Descriptor Table | Building a Simple Shell in C Part 3](https://youtube.com)](https://youtu.be/5saRv9J7Bn4)
 
-> **Watch on YouTube:** [How Linux Pipes Actually Work | Building a Simple Shell in C Part 3](https://youtu.be)
+> **Watch on YouTube:** [Unix Pipes: Finally Understand the File Descriptor Table | Building a Simple Shell in C Part 3](https://youtu.be/5saRv9J7Bn4)
 
 ---
 
 ## 🎥 Video Walkthrough — Part 4 (shell_v4.c) — Input/Output Redirection
-[![How Linux I/O Redirection Actually Works | Building a Simple Shell in C Part 4](https://youtube.com)](https://youtu.be)
+[![How Linux I/O Redirection Actually Works | Building a Simple Shell in C Part 4](https://youtube.com)](https://youtu.be/ss-5j0la44c)
 
-> **Watch on YouTube:** [How Linux I/O Redirection Actually Works | Building a Simple Shell in C Part 4](https://youtu.be)
-
+> **Watch on YouTube:** [How Linux I/O Redirection Actually Works | Building a Simple Shell in C Part 4](https://youtu.be/ss-5j0la44c)
 
 
 ---
