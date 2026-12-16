@@ -6,13 +6,12 @@
 #define BUFFER_SIZE 32
 #define MAX_ARGS 6
 
-
 int main() {
     
     while (1) {
         
         //initialize array of char stars  
-        char *arguments[MAX_ARGS] =  {NULL};
+        char *arguments[MAX_ARGS] = {NULL};
         
         //Initialize input buffer with null characters. This is a good way to clear out the buffer before each shell prompt. 
         char buffer[BUFFER_SIZE] = {'\0'};
@@ -21,7 +20,7 @@ int main() {
         printf("$");  
     
         //get input from user. if we exit(1) on NULL, control D will work
-        if (fgets(buffer,BUFFER_SIZE,stdin) == NULL) {
+        if (fgets(buffer, BUFFER_SIZE, stdin) == NULL) {
             exit(1);
         } 
 
@@ -29,7 +28,7 @@ int main() {
         int index = 0;
         int inside = 0;  // 0 means outside the token
         char *saved_address = NULL;
-        for(int i = 0; i < BUFFER_SIZE - 1; i++)
+        for (int i = 0; i < BUFFER_SIZE - 1 && index < MAX_ARGS - 1; i++)
         {
             if (buffer[i] == '\n') {
                 break;
@@ -54,12 +53,12 @@ int main() {
         if (arguments[0] == NULL) {
             continue;
         }
-        pid_t pid = fork();
+        pid_t fork_return = fork();
           
-        if (pid < 0) {
+        if (fork_return < 0) {
             perror("fork failed");
             
-        } else if (pid == 0) { 
+        } else if (fork_return == 0) { 
         // Child stuff
             if (execvp(arguments[0], arguments) < 0) {
                 perror("execvp failed");
@@ -72,6 +71,5 @@ int main() {
 
     }
 }
-       
-    }
-}
+
+ 
